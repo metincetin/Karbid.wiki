@@ -1,0 +1,100 @@
+### Creating Elements
+Elements can be defined simply by adding **@** prefix.
+```javascript
+@{
+}
+```
+
+This will simply create an element. By default, the tag is **div**
+
+The class name and id are specified similiarly to css
+
+```css
+@tag.class.name#id{
+}
+```
+
+Created elements will be stored inside karbid.elements object. You can acces them by adding `karbid.elements.elementId`
+
+### Child Elements
+
+Elements can be created inside other elements simply writing them inside the element.
+
+```css
+@#parent{
+    @#child{
+        @#child2{
+        }
+    }
+}
+```
+
+### Properties
+
+```css
+@#element{
+    propertyName:propertyValue
+}
+```
+
+**These are the available properties:**
+
+`html` Sets the innerHTML of the element
+
+`width` Sets the width of the element
+
+`height` Sets the height of the element
+
+
+`style` Sets the style of the element. Requires css code
+
+`stylejs` Sets the style of the element. Requires json
+
+`style.styleProperty` Sets the specific style property of the element.
+
+`background-color` Sets the background color
+
+`border` Sets the border
+
+
+
+`placeholder` Sets the placeholder
+
+`type` Sets the type
+
+`attr-attrName` Sets the attribute
+
+
+`ev-eventName` Adds event listener. Requires javascript code.
+
+`click` Adds event listener for click. Equivelent of ev-click. Requires javascript code
+
+`ìnput` Adds event listener for input. Equivelent of ev-input. Requires javascript code
+
+Events and style property are written inside double brackets.
+```javascript
+@{
+    ev-eventName:{{
+        //javascript code goes here
+    }}
+    style:{{
+        //css code goes here
+    }}
+}
+```
+
+#### Example
+
+```javascript
+@button{
+    html:"Click me"
+    width:"100%"
+    style:{
+        background-color:blue;
+        color:white;
+    }
+    click:{{
+        alert("Hello world!");
+    }}
+}
+```
