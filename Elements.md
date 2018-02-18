@@ -1,3 +1,4 @@
+### Creating Elements
 Elements can be defined simply by adding **@** prefix.
 ```javascript
 @{
@@ -15,12 +16,21 @@ The class name and id are specified similiarly to css
 
 Created elements will be stored inside karbid.elements object. You can acces them by adding `karbid.elements.elementId`
 
-### Inline Elements
+### Child Elements
 
-Elements can be created inside other elements simply writing them inside that element.
+Elements can be created inside other elements simply writing them inside the element.
 
 ```
 @#parent{
     @#child{
+        @#child2{
+        }
+    }
 }
+```
+
+### Properties
+
+```
+@#element{
 ```
