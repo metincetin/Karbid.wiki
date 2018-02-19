@@ -1,6 +1,7 @@
 Karbid has some functions that helps building. Functions are called by 
 
 `functionName arg1 arg2 arg3 argN`
+
 To use javascript in arguments, write them in parenthesis.
 
 `request GET ("/"+"p") x`
