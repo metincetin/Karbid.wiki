@@ -1,0 +1,14 @@
+[Home](https://github.com/metin309/Karbid/wiki)
+
+## Getting Started
+
+[Installation](https://github.com/metin309/Karbid/wiki/Installation)
+
+## Programming
+[Elements](https://github.com/metin309/Karbid/wiki/Elements)
+
+[Loops](https://github.com/metin309/Karbid/wiki/Loops)
+
+[If-Else](https://github.com/metin309/Karbid/wiki/If-Else)
+
+[Functions](https://github.com/metin309/Karbid/wiki/Functions)
