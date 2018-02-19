@@ -4,6 +4,8 @@
 
 [Installation](https://github.com/metin309/Karbid/wiki/Installation)
 
+[Rendering Karbid code](https://github.com/metin309/Karbid/wiki/Rendering-Karbid-Code)
+
 ## Programming
 [Elements](https://github.com/metin309/Karbid/wiki/Elements)
 
