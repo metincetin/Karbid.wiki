@@ -14,7 +14,7 @@ The class name and id are specified similiarly to css
 }
 ```
 
-Created elements will be stored inside karbid.elements object. You can acces them by adding `karbid.elements.elementId`
+Created elements will be stored inside `karbid.elements` object. You can acces them by adding `karbid.elements.elementId`
 
 ### Child Elements
 
@@ -67,19 +67,19 @@ Elements can be created inside other elements simply writing them inside the ele
 
 `ev-eventName` Adds event listener. Requires javascript code.
 
-`click` Adds event listener for click. Equivelent of ev-click. Requires javascript code
+`click` Adds event listener for click. Equivalent of ev-click. Requires javascript code
 
-`ìnput` Adds event listener for input. Equivelent of ev-input. Requires javascript code
+`ìnput` Adds event listener for input. Equivalent of ev-input. Requires javascript code
 
-Events and style property are written inside double brackets.
+Events are written inside double brackets.
 ```javascript
 @{
     ev-eventName:{{
         //javascript code goes here
     }}
-    style:{{
+    style:{
         //css code goes here
-    }}
+    }
 }
 ```
 
