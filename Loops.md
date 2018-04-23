@@ -5,17 +5,16 @@ For and foreach loops can be used by adding `(varName:targetNumberOrArray)` next
 }
 ```
 
-This will create 4 buttons. The value is saved as an attribute.
+This will create 4 buttons. The value can be accessed as `this.i`
 
 ```javascript
 @button(i:4){
-    html:"I am number " + this.getAttribute("i")
+    html:"I am number " + this.i
 }
 ```
 For foreach, an array must be entered on the right side
 ```javascript
 @button(drink:[{name:"Tea",cost:2},{name:"Ayran",cost:2},{name:"Coffee",cost:4},{name:"Water",cost:1}]){
-    html:"Order " + JSON.parse(this.getAttribute("drink")).name + " cost: "+ JSON.parse(this.getAttribute("drink")).cost
+    html:"Order " + this.drink.name + " cost: "+ this.drink.cost
 }
 ```
-As value are saved as string, `JSON.parse` must be called in order to convert it into an object.
