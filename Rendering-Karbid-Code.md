@@ -33,3 +33,24 @@ Renders karbid file (.kd) inside specified element. Element can be undefined. By
 </html>
 
 ```
+
+You can also use Template Literals `  `` ` to render the karbid code with `karbid.render` method
+
+```html
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Karbid Example</title>
+	<script src="src/karbid.js"></script>
+</head>
+<body>
+
+</body>
+<script>
+karbid.render(`
+    @h1{
+        html:"This is karbid!"
+    }
+`)
+</script>
+```
