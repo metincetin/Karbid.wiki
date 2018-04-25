@@ -6,7 +6,7 @@
 
 [Rendering Karbid code](https://github.com/metin309/Karbid/wiki/Rendering-Karbid-Code)
 
-## Programming
+## The Language
 [Elements](https://github.com/metin309/Karbid/wiki/Elements)
 
 [Loops](https://github.com/metin309/Karbid/wiki/Loops)
@@ -14,3 +14,5 @@
 [If-Else](https://github.com/metin309/Karbid/wiki/If-Else)
 
 [Functions](https://github.com/metin309/Karbid/wiki/Functions)
+
+[Bindings](https://github.com/metin309/Karbid/wiki/Bindings)
