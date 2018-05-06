@@ -2,7 +2,11 @@
 
 ## Getting Started
 
-[Installation](https://github.com/metin309/Karbid/wiki/Installation)
+### Installation
+
+[Direct Installation](https://github.com/metin309/Karbid/wiki/Installation)
+
+[npm](https://github.com/metincetin/Karbid/wiki/npm-installation-and-usage)
 
 [Rendering Karbid code](https://github.com/metin309/Karbid/wiki/Rendering-Karbid-Code)
 
