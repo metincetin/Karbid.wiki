@@ -18,7 +18,7 @@ var karbid = require("karbid")
 
 `karbid.options.head` head tag for the page. `<meta charset="utf8"> ` by default
 
-`karbid.options.clientJSPath` path of karbid javascript file. `src/karbid.min.js` by default
+`karbid.options.jsPath` path of karbid javascript file. `__dirname+"src/karbid.min.js"` by default
 
 `karbid.options.vars` the object the data stored in. `window` by default
  
@@ -28,8 +28,6 @@ var karbid = require("karbid")
 var express = require('express')
 var app = express()
 var karbid = require('karbid')
-
-app.use(express.static("karbid/"))
 
 var x = "Hello world"
 var y = "This is karbid."
@@ -44,6 +42,8 @@ app.get("/",function(req,res){
 		}
 	`,{var1:x,var2:y}))
 })
+
+//rendering file
 app.get("/file",function(req,res){
 	res.send(karbid.renderFile("helloWorld.kd",{var1:x,var2:y}))
 });
