@@ -20,3 +20,5 @@
 [Functions](https://github.com/metin309/Karbid/wiki/Functions)
 
 [Bindings](https://github.com/metin309/Karbid/wiki/Bindings)
+
+[Regions](https://github.com/metin309/Karbid/wiki/Regions)
