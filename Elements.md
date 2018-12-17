@@ -14,7 +14,12 @@ The class name and id are specified similiarly to css
 }
 ```
 
-Created elements will be stored inside `karbid.elements` object. You can acces them by adding `karbid.elements.elementId`
+You can also predefine attributes inside brackets with some javascript code
+```css
+@input[type="number",value=4+4]{
+} 
+```
+Created elements will be stored inside `karbid.elements` object. You can access them by adding `karbid.elements.elementId`
 
 ### Child Elements
 
