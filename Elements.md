@@ -1,11 +1,11 @@
 ### Creating Elements
-Elements can be defined simply by adding **@** prefix.
+Elements are defined with **@** prefix.
 ```javascript
 @{
 }
 ```
 
-This will simply create an element. By default, the tag is **div**
+This will create an element. By default, the tag is **div**
 
 The class name and id are specified similiarly to css
 
@@ -19,11 +19,12 @@ You can also predefine attributes inside brackets with some javascript code
 @input[type="number",value=4+4]{
 } 
 ```
-Created elements will be stored inside `karbid.elements` object. You can access them by adding `karbid.elements.elementId`
+Created elements will be stored inside `karbid.elements` object. You can access them by
+`karbid.elements.elementId`
 
 ### Child Elements
 
-Elements can be created inside other elements simply writing them inside the element.
+Elements can be created inside other elements writing them inside the element.
 
 ```css
 @#parent{
@@ -49,7 +50,6 @@ Elements can be created inside other elements simply writing them inside the ele
 `width` Sets the width of the element
 
 `height` Sets the height of the element
-
 
 `style` Sets the style of the element. Requires css code
 
