@@ -18,3 +18,13 @@ For foreach, an array must be entered on the right side
     html:"Order " + this.drink.name + " cost: "+ this.drink.cost
 }
 ```
+
+### Fallbacks
+With fallbacks, you can specify a karbid element that will be rendered if the loop does not create any element. Add a "=>" end of the loop and create an element like you normally would.
+```css
+@button(i:someArray){
+    html:"Loop works perfectly"
+}=>@button{
+    html:"Array is empty. Fallback element is rendered"
+}
+```
