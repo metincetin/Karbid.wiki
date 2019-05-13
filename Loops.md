@@ -18,6 +18,20 @@ For foreach, an array must be entered on the right side
     html:"Order " + this.drink.name + " cost: "+ this.drink.cost
 }
 ```
+#### Inline elements with loops
+
+Inline elements can be used with loops. You need to specify the loop before the `>` operator.
+```css
+@#parent(i:4)>button{
+    text:"Four div#parent and a button in each"
+}
+@#parent>#inner(i:8)>button{
+    text:"A div#parent, inside it are eight div#inner and a button in each"
+}
+@#parent>#inner(i:2)>button(a:3){
+    text:"A div#parent, inside it are two div#inner and three buttons in each"
+}
+```
 
 ### Fallbacks
 With fallbacks, you can specify a karbid element that will be rendered if the loop does not create any element. Add a "=>" end of the loop and create an element like you normally would.
