@@ -34,6 +34,19 @@ Elements can be created inside other elements writing them inside the element.
     }
 }
 ```
+#### Inline elements
+
+You can specify parent elements inline with `>` operator
+
+```css
+@#parent>button#child{
+    text:"Hello"
+}
+
+@#topmost>#parent>button{
+    text:"Hello"
+}
+```
 
 ### Properties
 
@@ -46,6 +59,8 @@ Elements can be created inside other elements writing them inside the element.
 **These are the available properties:**
 
 `html` Sets the innerHTML of the element
+
+`text` Sets the innerHTML of the element (equivalent of `html`)
 
 `width` Sets the width of the element
 
